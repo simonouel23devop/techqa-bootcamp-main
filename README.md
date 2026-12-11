@@ -1,10 +1,15 @@
-# Automaton training 
+# Test Automation & CI/CD Training:
 --------------------
-PixelVault is a fictional online video game shop, built as a system under test for SDET training. It has a React
-frontend and six ASP.NET Core services. Each service uses controller → service → repository layering, and the
-service layers contain business rules written to be unit tested, mocked and mutation tested.
+System Under Test (SUT): PixelVault, a fictional online video game store with a React frontend and six ASP.NET Core services.
 
-The purpose of this folder is a training for automaton and pipeline.
+Architecture:
+-------------
+ Each service follows Controller → Service → Repository layering, with business rules in the service layer designed for unit testing, mocking, and mutation testing.
 
-Automation = the process of using scripts, tools, or frameworks to run tests automatically without manual input.
+Goal:
+-----
+ Build practical skills in automated testing and CI/CD pipelines—using scripts, tools, and frameworks to run checks automatically without manual input.
 
+PixelVault (SUT): React UI → 6 ASP.NET Core APIs (Controller → Service → Repository, rich service-layer business logic)
+
+Automation & Pipeline: Unit / Mock / Mutation Tests → Automated CI/CD checks
