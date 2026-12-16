@@ -13,3 +13,10 @@ Goal:
 PixelVault (SUT): React UI → 6 ASP.NET Core APIs (Controller → Service → Repository, rich service-layer business logic)
 
 Automation & Pipeline: Unit / Mock / Mutation Tests → Automated CI/CD checks
+
+
+<img width="800" height="600" alt="automaton_final_gif" src="https://github.com/user-attachments/assets/c33d8419-2967-4e7c-a274-43ce6e9026a8" />
+
+
+
+
